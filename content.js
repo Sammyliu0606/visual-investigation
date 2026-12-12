@@ -31,160 +31,115 @@
 window.STORY = {
   title: "Pro-Beijing groups silenced and attacked protesters during Xi’s D.C. visit",
   author: "Sammy Liu",
-  updated: "October 12, 2026",
+  updated: "December 12, 2026",
 
   blocks: [
     {
       type: "text",
-      text: "Protesters opposing the Chinese Communist Party were blocked, harassed and attacked in Washington DC during Chinese President Xi Jinping’s September visit."
+      text: "Carrying the same oversized black umbrellas in the sunshine, individuals in matching outfits — khaki caps, sunglasses, black face masks and dark jackets — confronted protestors during Chinese leader Xi Jinping's late September visit to Washington D.C. Along with Chinese embassy staff and private security guards hired by the embassy, these individuals hit protesters with metal poles, used pepper spray inches from faces, beat up, blocked and pushed back anti-Beijing protesters, as U.S. police watched."
     },
     {
       type: "text",
-      text: "Those acted violence included pro-Beijing crowds, guards from a security firm contracted by the Chinese Embassy, and a pro-Beijing community leader with a documented history of organizing crowds that attack protesters during Xi’s visit in San Fransisco in 2023. Masked individuals carried out many of the most violent attacks, according to an analysis of more than 50 videos and social media posts, while non of them were arrested by the US police at the scene. At least one was filmed passing through a security checkpoint into an area the U.S. Secret Service had closed to the public."
+      text: "China-born dissidents who have protested in the U.S. for years said it was the first time they had seen so many masked, identically dressed individuals at a demonstration."
     },
     {
       type: "text",
-      text: "Of several clashes between protesters and CCP supporters happened around the US Capital during Xi’s visit, the most extreme confrontations was on September 24, after Chinese First Lady Peng Liyuan ended her tour in the Smithsonian National Museum of Asian Art with Melania Trump."
-    },
-    {
-      type: "pair",
-      items: [
-        { media: "media/clip-01.mp4", credit: "APT" },
-        { media: "media/clip-02.mp4", credit: "X @ScarlettCa" }
-      ],
-      text: "When Peng was still touring the museum, the pro-CCP crowds directed by Chen Shanzhuan, a prominent leader in Chinese immigrants based in New York, were already gathered on Jefferson Dr. "
-    },
-    {
-      type: "pair",
-      items: [
-        { media: "media/12-3_X@LawrenceSellin.jpeg" },
-        { media: "media/12-2_X@LawrenceSellin.jpeg", credit: "X @LawrenceSellin" }
-      ],
-      text: "Chan has close ties to Beijing. In March 2024, he was the only American in a small group of overseas Chinese invited to China’s top political advisory body, The New York Times reported. The business and hometown associations he runs have organized multiple events in New York City attended by Chinese officials. He also helped organize crowds of supporters when Xi visited San Francisco in 2023."
-    },
-    {
-      type: "pair",
-      items: [
-        { media: "media/clip-03.mp4", credit: "X @standwithfree" },
-        { media: "media/clip-03-1.mp4", credit: "X @whyyoutouzhele" }
-      ],
-      text: "When Peng stepped out the museum at around 2pm and waved to the crowds, pro-CCP supporters began chanting “Warmly welcome (to the U.S.)” together. Still, some dissidents among the crowds tried to expressed their opposition to Xi Jinping. One protester loudly shouted, “Xi Jinping is a devil!” But many around them soon moved not only to silence them but to attack them for what they said."
-    },
-    {
-      type: "heading",
-      text: "Silenced by force"
-    },
-    {
-      type: "media",
-      side: "left",
-      media: "media/clip-04.mp4",
-      credit: "X @standwithfree",
-      text: "As a protester, Kai Lee, shouted “Step down, Xi Jinping,” Chan thrust a megaphone blaring a pre-recorded “Welcome, welcome, warmly welcome” directly into his face, apprently to drown him out."
-    },
-    {
-      type: "media",
-      side: "right",
-      media: "media/clip-05.mp4",
-      credit: "AP, X @nicksortor",
-      text: "The same type of megaphone, looping the same recorded chant, appeared at welcome gatherings across the city."
-    },
-    {
-      type: "media",
-      side: "left",
-      media: "media/clip-06.mp4",
-      credit: "X @standwithfree, @whyyoutouzhele, @ScarlettCa",
-      text: "At the same time, two masked individuals opened their black umbrellas between Peng and the protesters, apparently to keep her from seeing them."
-    },
-    {
-      type: "media",
-      side: "left",
-      media: "media/clip-07.mp4",
-      credit: "X @whyyoutouzhele, @ScarlettCa",
-      text: "When another protester, Xinzhan Dong, raised a banner reading “Xi Jinping, step down! Chinese Communist Party, step down!”, at least four masked individuals rushed up from behind, and one of them wielding a large closed black umbrella like a baton. At the same moment, a pro-CCP individual tore the banner from his hands."
-    },
-    {
-      type: "media",
-      side: "left",
-      media: "media/clip-08.mp4",
-      credit: "X @whyyoutouzhele, @ScarlettCa",
-      text: "Guanjun Geng, standing besides Dong, grabbed the umbrella’s tip as it was jabbed toward them and struggled with the masked individual for control of it. Soon, he was carried away by the ICS police to the back of the crowd and was thrown to the ground."
-    },
-    {
-      type: "pair",
-      items: [
-        { media: "media/07-1_X@SomeCharlieBear.png", credit: "X @SomeCharlieBear" },
-        { media: "media/clip-09.mp4", credit: "X @JenniferZeng15" }
-      ],
-      text: "The black umbrella resembles a design in a Chinese patent for a multifunctional anti-riot umbrella intended for police use. It can be a baton when closed and its canopy shields against knives, sticks and stones when opened. The umbrella also includes a tear gas in the handle. Plainclothes police around Tiananmen Square have been seen carrying similar umbrellas."
-    },
-    {
-      type: "media",
-      side: "left",
-      media: "media/clip-10.mp4",
-      credit: "X @whyyoutouzhele, @standwithfree",
-      text: "Pengfei Niu came forward to the conflict, but was soon beaten by another masked individuals and dragged by three to the back of the crowds violently. Niu was pushed on the ground in front of the US Park Police."
-    },
-    {
-      type: "heading",
-      text: "Targeted attacks"
+      text: "\"Never like this time in DC — there were so, so many (masked individuals) ... First time they had this kind of gear (black umbrellas),\" said Cai Xiaoli, a Los Angeles-based protester who left China and has protested in the U.S. since 2023. In Los Angeles, she said, she had only seen scattered individuals with masks at protests."
     },
     {
       type: "text",
-      text: "Amid the clashes, a masked woman pepper-sprayed four protesters at different times and places. Each time, she walked straight toward her target, sprayed them in the face and was gone within two seconds. All four were members of the Democratic Party of China, a group founded by dissidents and banned by the Chinese Communist Party."
+      text: "Howard Center for Investigative Journalism analysis of a hundred photos and videos from social media, footage from witnesses and victims and interviews with them and experts shows an organized movement during the two events to obstruct activists."
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/clip-11.mp4", credit: "X @whyyoutouzhele" },
-        { media: "media/08-2_X@MinMin89485072.jpeg", credit: "X @MinMin89485072" }
-      ],
-      text: "The first was Mingfa Huang, who joined the party in Los Angeles in 2023 and has been active in the pro-democracy movement. The woman rushed up from behind him, sprayed him at least three times from two angles and ran off."
+      type: "text",
+      text: "None of the violent anti Chinese protestors were detained or charged during all confrontations happening during Xi’s visit, according to police."
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/clip-12.mp4", credit: "X @whyyoutouzhele" },
-        { media: "media/clip-13.mp4", credit: "X @MinMin89485072" }
-      ],
-      text: "Seconds later, she walked straight up to Guanjun Geng, an active member of the party’s Los Angeles branch. Geng had just been thrown to the ground by a guard from ICS, the security firm contracted by the Chinese Embassy. The woman crouched down, sprayed him and left. U.S. Park Police officers were only steps away."
+      type: "text",
+      text: "A witness and an activist with Students for a Free Tibet said police officers told them on separate occasions that some of the counterprotesters had diplomatic immunity. Such immunity prohibits US authorities from arresting or prosecuting persons employed at foreign embassies and consular offices under U.S. and international law."
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/clip-14.mp4", credit: "X @whyyoutouzhele" },
-        { media: "media/clip-15.mp4", credit: "X @MinMin89485072" }
-      ],
-      text: "She then went straight for Pizheng Hu and, finally, Jianxin Guo, both members of the party’s San Francisco branch."
+      type: "text",
+      text: "\"There's a high possibility that nothing will happen because they have immunity,\" a witness said he was told by an U.S. Secret Service officer when he was making a statement after a violent confrontation."
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/08-4_X@MinMin89485072.jpeg", credit: "X @MinMin89485072" },
-        { media: "media/Screenshot 2026-10-13 at 10.22.40 PM.png", credit: "X @MinMin89485072" }
-      ],
-      text: "US Park Police, MPD and USSS all said they didn’t make any arrest during the conflict and USPP said “no one was able to identify the suspect who used the pepper spray when USPP arrived on scene.”"
+      type: "text",
+      text: "Police said five people were arrested during Xi's visit, all in a single confrontation. All five were anti-Xi protesters, according to arrest reports obtained by the Howard Center and interviews with protesters. No one was arrested in any of the other confrontations, including two that turned violent and led to injuries."
     },
     {
       type: "heading",
-      text: "Masked individuals"
+      text: "Targeted attack in front of the Smithsonian museum"
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/64_X@jenniferzeng97.jpeg", credit: "X @jenniferzeng97" },
-        { media: "media/clip-16.mp4", credit: "X @jenniferzeng97" },
-        {media: "media/clip-17.mp4", credit: "X @dayutalk" }
-      ],
-      text:"Masked individuals dressed exactly like those in this confrontation — khaki baseball caps, sunglasses, black masks and dark jackets — appeared in large numbers on Washington streets during Xi’s visit. They wore no visible badges or identification but videos show them patrolling around protest sites across Washington DC and filming protesters’ faces up close, and in this confrontation, they used force to silence protesters and picked out some of them to attack."
+      type: "media",
+      side: "left",
+      media: "media/smith-01.mp4",
+      credit: "Cai Xiaoli",
+      text: `At Sept. 24 noon, when Chinese First Lady Peng Liyuan was still touring with Melania Trump in the Smithsonian National Museum of Asian Art, Chen Shanzhuan, a prominent leader in Chinese immigrants based in New York already orchestrated a large group of pro-CCP crowds gathered outside the exit of the museum.
+
+      Chen played a similar role when Xi visited San Francisco in 2023, organizing crowds showing support along the streets. The following year, he attended a meeting in China of the top body of the United Front, a network of groups CCP uses to spread its influence in China and abroad.`
     },
     {
-      type: "pair",
-      items: [
-        { media: "media/clip-18.mp4", credit: "X @muyang" },
-        { media: "media/65-2_X@HPizheng.jpeg", credit: "X @HPizheng" },
-        {media: "media/65_X@HPizheng11983 2.jpeg", credit: "X @dHPizheng" }
-      ],
-      text:"There are signs these masked individuals were not acting alone. A video shows a group of them filing into an area on Constitution Avenue that the Secret Service had closed to the public. The Secret Service said the sidewalks around the Waldorf Astoria “were closed during this visit” and that “some pedestrians may have been prompted to provide proof of residency or work to access areas around this site.” A photo taken during the confrontation shows the masked woman who used pepper spray talking with a ICS guard. Another photo shows her leaving the scene escorted by other masked individuals."
-    }
+      type: "media",
+      side: "left",
+      media: "media/smith-02.mp4",
+      credit: "Cai Xiaoli",
+      text: `As Peng stepped out of the museum, pro-CCP crowds began chanting \"Warmly welcome (to the U.S.)\" in unison. Geng Guanjun, a Los Angeles-based activist from China Democracy Party, along with a handful of anti-CCP protesters stood amid the CCP supporters, trying to express their opposition to Xi Jinping by shouting \"Step down, Xi Jinping.\"
+
+      Chen quickly thrust a megaphone blaring a pre-recorded “Welcome, welcome, warmly welcome” directly into a protester’s face.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-03.mp4",
+      credit: "Cai Xiaoli",
+      text: "Two masked, uniformed individuals then opened the huge black umbrellas between Peng and the protesters, apparently to keep her from seeing the objection."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-04.mp4",
+      credit: "Cai Xiaoli",
+      text: "When a protester, Dong Xinzhan, was about to raise his banner, five masked individuals rushed toward him."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-05.mp4",
+      credit: "Cai Xiaoli",
+      text: `One masked individual wearing earbuds, wielded a large closed black umbrella like a baton jabbing toward the Geng, who later grabbed the tip and struggled with the masked individual.
+      
+      At the same moment, a pro-CCP individual tore the banner from Dong's hands.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-06.mp4",
+      credit: "Cai Xiaoli",
+      text: "Geng was soon carried away by two security guards from ICS Security Services, who contracted with the Chinese embassy, to the back of the crowd and was thrown to the ground."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-07.mp4",
+      credit: "Cai Xiaoli",
+      text: "Another protester, Niu Pengfei came forward to the conflict, but was soon beaten by another masked individual and dragged by three to the back of the crowds violently. Two U.S. Park Police officers rushed to separate Niu and the masked individuals."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-08.mp4",
+      credit: "Cai Xiaoli",
+      text: "Lee Kai, who was part of anti-CCP protesters, was dragged to the back by Chen who grabbed his backpack."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/smith-08.mp4",
+      credit: "Cai Xiaoli",
+      text: `Amid the clashes, a masked woman pepper-sprayed four protesters at different times and places.
+      
+      Each time, she walked straight toward her target, sprayed them in the face and was gone within two seconds.`
+    },
   ]
 };

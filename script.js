@@ -8,7 +8,6 @@
   setText("title", S.title);
   setText("subtitle", S.subtitle);
   setText("byline", [S.author, S.updated].filter(Boolean).join(" | "));
-  setText("footer-note", S.author ? "By " + S.author : "");
 
   function setText(id, value) {
     const el = document.getElementById(id);

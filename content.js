@@ -1,31 +1,41 @@
 /*
   ============================================================
-  這是你唯一需要編輯的檔案
+  THIS IS THE ONLY FILE YOU NEED TO EDIT
   ============================================================
 
-  頁面由上到下的每一段，就是下面 blocks 裡的一個 { ... }。
-  想新增一段：複製一個 { ... }，貼在想要的位置，改內容就好。
-  每個 { ... } 之間要用逗號隔開。
+  Each section of the page, top to bottom, is one { ... } in the
+  blocks list below. To add a section, copy a { ... }, paste it where
+  you want it, and change the content. Separate each { ... } with a comma.
 
-  可用的段落類型（type）：
+  Block types (type):
 
-    "heading"  章節標題
-    "text"     只有文字
-    "media"    一段影片或照片 + 旁邊的文字（像華郵那樣左右交錯）
-               side: "left" 影片在左、"right" 影片在右
-    "wide"     滿版的大影片或照片，下面放圖說
-    "pair"     兩支影片／照片並排
+    "heading"  Section heading
+    "text"     Text only
+    "media"    A video or photo with text beside it (alternating sides)
+               side: "left" puts the media on the left, "right" on the right
+    "wide"     A full-width video or photo with a caption below
+    "pair"     Two or more videos/photos side by side
 
-  影片和照片：放進 media 資料夾，寫上檔名，例如 "media/clip-01.mp4"
-    - .mp4 / .webm 會被當成影片：捲到就自動播放（靜音、循環）
-    - .jpg / .png / .webp 會被當成照片
-    - subtitles（可選）：.vtt 字幕檔
-    - poster（可選）：影片載入前顯示的封面圖，例如 "media/clip-01.jpg"
-    - credit：圖說／來源，會顯示在影片下方
-    - sound: false（可選）：不顯示「Sound on」按鈕，適合本來就沒有聲音的影片
+  Videos and photos: put the file in the media folder and write its
+  path, e.g. "media/clip-01.mp4"
+    - .mp4 / .webm are treated as video: autoplays (muted, looping)
+      when scrolled into view
+    - .jpg / .png / .webp are treated as photos
+    - subtitles (optional): a .vtt subtitle file
+    - poster (optional): cover image shown before the video loads,
+      e.g. "media/clip-01.jpg"
+    - credit: caption/source, shown below the media
+    - sound: false (optional): hides the "Sound on" button, for clips
+      with no audio
 
-  文字裡空一行 = 新段落。可以用 <b>粗體</b>、<i>斜體</i>。
-  date（可選）：在段落上方顯示時間標記，適合記錄調查進度。
+  Text:
+    - A blank line starts a new paragraph. In a "..." string, write \n\n;
+      or wrap the text in backticks `...` and just press Enter twice.
+    - Don't type straight double quotes (") inside a "..." string; it
+      breaks the file. Use curly quotes “ ”, write \", or use backticks.
+    - <b>bold</b> and <i>italic</i> work.
+  date (optional): a timestamp shown above the block, useful for
+  logging the progress of the investigation.
 */
 
 window.STORY = {
@@ -135,7 +145,7 @@ window.STORY = {
     {
       type: "media",
       side: "left",
-      media: "media/smith-08.mp4",
+      media: "media/smith-09.mp4",
       credit: "Cai Xiaoli",
       text: `Amid the clashes, a masked woman pepper-sprayed four protesters at different times and places.
       

@@ -107,6 +107,12 @@ main { padding: 0 24px 12vh; }
 .media-left .aside { justify-self: start; }
 .media-right .aside { justify-self: end; }
 
+/* 直式影片：縮小，讓高度接近旁邊的文字 */
+.media.vertical {
+  max-width: 54rem;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+}
+
 .figure { margin: 0; }
 .frame {
   position: relative;
@@ -180,6 +186,8 @@ video::cue {
   .masthead { padding: 12vh 16px 8vh; }
   .block { margin-bottom: 10vh; }
   .media { grid-template-columns: 1fr; gap: 20px; }
+  .media.vertical { grid-template-columns: 1fr; }
+  .media.vertical .figure { width: 100%; max-width: 300px; justify-self: center; }
   .media-right .figure, .media-right .aside { order: 0; }
   .aside, .media-right .aside { max-width: none; justify-self: stretch; }
   .pair-row { flex-direction: column; align-items: stretch; }

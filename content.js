@@ -27,6 +27,8 @@
     - credit: caption/source, shown below the media
     - sound: false (optional): hides the "Sound on" button, for clips
       with no audio
+    - vertical: true (optional, "media" blocks): shows a vertical/portrait
+      clip at a smaller size so it lines up with the text beside it
 
   Text:
     - A blank line starts a new paragraph. In a "..." string, write \n\n;
@@ -150,6 +152,68 @@ window.STORY = {
       text: `Amid the clashes, a masked woman pepper-sprayed four protesters at different times and places.
       
       Each time, she walked straight toward her target, sprayed them in the face and was gone within two seconds.`
+    },
+        {
+      type: "heading",
+      text: "Protesters hit with metal poles outside of Chinese embassy"
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip1.mp4",
+      vertical: true,
+      credit: "X: @jian_niu94476",
+      text: `Hours after the Smithsonian attacks, a smaller group of protesters moved to the Chinese embassy to project messages on the outside of the building. Hired security guards and embassy staff with metal poles were waiting for them.
+
+      One man, wearing a blue jacket, was seen using a metal pole against at least four protestors. Another man, in a green jacket, attempted to disrupt the protest with a flashlight and eventually covered his face.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip2.mp4",
+      vertical: true,
+      credit: "X: @jian_niu94476",
+      text: `Xiang Liu, a member of the democracy group China Action, tries to force the man in the green jacket away from the truck, telling him to“back up, please, sir.”
+
+      Another protester is on top of the truck fending off CCP agents and grabbing at metal poles with reflective panels, which were used to block projections.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip3.mp4",
+      vertical: true,
+      credit: "X: @benzhou327",
+      text: "The protestor on the truck begins ripping up the reflective panel being thrust at him by the man in the blue jacket. It is the first instance of a metal pole being used against an embassy protestor."
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip4.mp4",
+      vertical: true,
+      credit: "X: @benzhou327",
+      text: `Liu spreads his arms and walks toward the CCP agents, as the man in the blue jacket swings at a fimling protester. 
+      
+      Around the same time, a masked individual reaches for a black umbrella on the ground. His jacket has the Chinese flag on it.
+      
+      The man in the blue jacket can also be seen swinging at another protester.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip5.mp4",
+      vertical: true,
+      credit: "X: @benzhou327",
+      text: `The man in the green jacket, now covering his face, approaches a protester.`
+    },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip6.mp4",
+      vertical: true,
+      credit: "X: @benzhou327",
+      text: `About 10 seconds later, Liu screams and falls to the ground, surrounded by hired guards and the man in the blue jacket. In an interview, Liu said he stumbled backward because a metal pole was pressed against his neck.
+      
+      Hospital records from that night show Liu was treated for neck pain at nearby Sibley Memorial Hospital.`
     },
   ]
 };

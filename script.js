@@ -125,7 +125,7 @@
       return s;
     },
     media(b) {
-      const s = el("section", "block media " + (b.side === "right" ? "media-right" : "media-left"));
+      const s = el("section", "block media " + (b.side === "right" ? "media-right" : "media-left") + (b.vertical ? " vertical" : ""));
       s.appendChild(figure(b));
       const side = el("div", "aside");
       const st = stamp(b.date); if (st) side.appendChild(st);

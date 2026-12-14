@@ -159,10 +159,10 @@ window.STORY = {
 
             An FBI agent interviewed two victims and another witness more than a month after the incident, according to a victims who went to the FBI office on Nov.19. The FBI's Washington Field Office declined to comment on the incident. In a general statement on transnational repression, the bureau said no one should be subjected to "threats, intimidation, or harm" for exercising their rights, including the right to protest.`,
       items: [
-        { src: "media/victim01.png", credit: "Hu Pizheng" },
-        { src: "media/victim02.png", credit: "Hu Pizheng" },
-        { src: "media/victim03.png", credit: "Hu Pizheng" },
-        { src: "media/victim04.png", credit: "Hu Pizheng" }
+        { media: "media/victim01.png", credit: "Hu Pizheng" },
+        { media: "media/victim02.png", credit: "Hu Pizheng" },
+        { media: "media/victim03.png", credit: "Hu Pizheng" },
+        { media: "media/victim04.png", credit: "Hu Pizheng" }
       ]
     },
         {

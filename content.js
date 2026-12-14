@@ -153,6 +153,18 @@ window.STORY = {
       
       Each time, she walked straight toward her target, sprayed them in the face and was gone within two seconds.`
     },
+    {
+      type: "pair",
+      text: `U.S. Park Police officers were aware of the injuries and helped call an ambulance. However, the victims told the Howard Center that officers did not interview them or try to identify the assailant. At least one victim said they knew who the attacker was but was never asked. In an emailed statement, Park Police said its officers rendered aid to and interviewed the victims, but that none of them could identify a suspect or provide enough information. Because of the limited information, the agency said, it did not open an investigation. 
+
+            An FBI agent interviewed two victims and another witness more than a month after the incident, according to a victims who went to the FBI office on Nov.19. The FBI's Washington Field Office declined to comment on the incident. In a general statement on transnational repression, the bureau said no one should be subjected to "threats, intimidation, or harm" for exercising their rights, including the right to protest.`,
+      items: [
+        { media: "media/victim01.png", credit: "Hu Pizheng" },
+        { media: "media/victim02.png", credit: "Hu Pizheng" },
+        { media: "media/victim03.png", credit: "Hu Pizheng" },
+        { media: "media/victim04.png", credit: "Hu Pizheng" }
+      ]
+    },
         {
       type: "heading",
       text: "Protesters hit with metal poles outside of Chinese embassy"

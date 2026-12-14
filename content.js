@@ -215,5 +215,13 @@ window.STORY = {
       
       Hospital records from that night show Liu was treated for neck pain at nearby Sibley Memorial Hospital.`
     },
+    {
+      type: "media",
+      side: "left",
+      media: "media/embassy_clip8.mp4",
+      vertical: true,
+      credit: "X: @jian_niu94476",
+      text: `After police arrive, a masked individuals approaches a protester with a metal pole and kicks a cone out of the way. The protester kicks back a tattered umbrella before an officer intervenes.`
+    },
   ]
 };

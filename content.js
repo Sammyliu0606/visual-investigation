@@ -233,7 +233,7 @@ window.STORY = {
       media: "media/embassy_clip8.mp4",
       vertical: true,
       credit: "X: @jian_niu94476",
-      text: `After police arrive, a masked individuals approaches a protester with a metal pole and kicks a cone out of the way. The protester kicks back a tattered umbrella before an officer intervenes.`
+      text: `After police arrive, a masked individual approaches a protester with a metal pole and kicks a cone out of the way. The protester kicks back a tattered umbrella before an officer intervenes.`
     },
   ]
 };

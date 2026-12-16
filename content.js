@@ -64,7 +64,7 @@ window.STORY = {
     },
     {
       type: "text",
-      text: "None of the violent anti Chinese protestors were detained or charged during all confrontations happening during Xi’s visit, according to police."
+      text: "None of the violent anti Chinese protestors were detained or charged during all confrontations happening during Xi’s visit, including those turned violent and led to injuries, according to police. Five people arrested during Xi’s visit were all anti-Xi protesters, according to arrest reports obtained by the Howard Center and interviews with protesters."
     },
     {
       type: "text",
@@ -73,10 +73,6 @@ window.STORY = {
     {
       type: "text",
       text: "\"There's a high possibility that nothing will happen because they have immunity,\" a witness said he was told by an U.S. Secret Service officer when he was making a statement after a violent confrontation."
-    },
-    {
-      type: "text",
-      text: "Police said five people were arrested during Xi's visit, all in a single confrontation. All five were anti-Xi protesters, according to arrest reports obtained by the Howard Center and interviews with protesters. No one was arrested in any of the other confrontations, including two that turned violent and led to injuries."
     },
     {
       type: "heading",

@@ -48,7 +48,7 @@ window.STORY = {
   blocks: [
     {
       type: "text",
-      text: "Carrying the same oversized black umbrellas in the sunshine, individuals in matching outfits — khaki caps, sunglasses, black face masks and dark jackets — confronted protestors during Chinese leader Xi Jinping's late September visit to Washington D.C. Along with Chinese embassy staff and private security guards hired by the embassy, these individuals hit protesters with metal poles, used pepper spray inches from faces, beat up, blocked and pushed back anti-Beijing protesters, as U.S. police watched."
+      text: "Carrying the same oversized black umbrellas in the sunshine, individuals in matching outfits — khaki caps, sunglasses, black face masks and dark jackets — confronted protestors during Chinese leader Xi Jinping's late September visit to Washington D.C. Along with prominent leaders from Chinese community, Chinese embassy staffs and private security guards hired by the embassy, these individuals hit protesters with metal poles, used pepper spray inches from faces, beat up, blocked and pushed back anti-Beijing protesters, as U.S. police watched."
     },
     {
       type: "text",
@@ -74,6 +74,30 @@ window.STORY = {
       type: "text",
       text: "\"There's a high possibility that nothing will happen because they have immunity,\" a witness said he was told by an U.S. Secret Service officer when he was making a statement after a violent confrontation."
     },
+    {
+      type: "heading",
+      text: "Assailants linked to China"
+    },
+    {
+      type: "text",
+      text: "Several confrontations broke out between CCP supporters and anti-CCP protesters during Xi's visit to Washington from Sept. 23 to 25. The assailants fell into three main groups."
+    },
+    {
+      type: "text",
+      text: "The first was pro-CCP crowds organized by local Chinese community groups, whose flights, meals and lodging were subsidized so they could show support for Xi. The crowds were organized the same way as those that appeared in San Francisco during Xi's 2023 visit, and at least two of the same prominent Chinese community leaders appeared to direct them. In some cases, crowd members became physical with protesters, pushing them away and blocking them from expressing their views."
+    },
+    {
+      type: "text",
+      text: "The second was private security guards from ICS Security Service, a company contracted by the Chinese Embassy. Wearing light or dark green jackets, the guards appeared at many protest sites, keeping order and separating the crowds when tensions escalated. But in at least two cases documented by the Howard Center, they also pushed protesters, carried them away and jabbed at them with umbrella frames. ICS Security Service and the Chinese Embassy did not respond to requests for comment."
+    },
+    {
+      type: "text",
+      text: "The third was masked individuals in matching outfits, some wearing earpieces, who moved in coordination. They filmed protesters at close range and sometimes asked which group they belonged to or where they were from. They grew more aggressive when they noticed someone filming them, telling protesters to stop filming even as they filmed the protesters themselves. In one case, several masked individuals surrounded and followed a female protester, told her to leave and stop filming, then threatened to hit her."
+    },
+    {
+      type: "text",
+      text: "In the two confrontations the Howard Center reconstructed in detail, the masked individuals started the violence. The Howard Center has not been able to identify them or confirm whether they were hired by the embassy or traveled with Xi's delegation. However, two videos show a group of them being allowed into an area the Secret Service had closed to the public."
+    },  
     {
       type: "heading",
       text: "Targeted attack in front of the Smithsonian museum"
